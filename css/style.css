@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fefadd, #ffffff);
+    color: #111;
+}
+
+.cabecalho {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    padding: 18px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 50, 104, 0.92);
+    backdrop-filter: blur(10px);
+    color: white;
+    border-radius: 25px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    padding: 7px 15px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: white;
+    color: #003268;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+/*Não funcionou/*
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    padding: 150px 8% 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.p-paragrafo1 {
+    padding-top: 30px;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border: 2px solid #1f2878;
+    border-radius: 5px;
+}
+
+.texto {
+    width: 50%;
+}
+
+.tag {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 18px;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #004cff;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.texto h1 {
+    font-size: 56px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: #071b4d;
+}
+
+.texto p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.paragrafo-pai {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    border: 2px solid #2a4686;
+    border-radius: 10px;
+    box-shadow: 20px 8px 20px 8px rgba(0, 0, 0, 0.15);
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #2a4686;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.35);
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+}
+
+.imagem-box {
+    width: 43%;
+}
+
+.imagem-box img {
+    background-size: cover; 
+    width: 510px;
+    height: 330px;
+    border-radius: 3%;
+    border: 2px solid #004cff;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+    margin-left: 60px;
+}
+
+.container-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+}
+
+
+.img-autismo {
+    width: 280px;
+    border-radius: 25px;
+}
+
+
+.img-autismo-espelhada {
+    width: 280px;
+    border-radius: 25px;
+    transform: scaleX(-1);
+}
+
+/* SEÇÕES */
+.secao {
+    min-height: 100vh;
+    padding: 130px 8% 80px;
+    background-image: url('https://cdn.careplus.com.br/gerinstitucional/Src/Images/Post/93acdbec2cb807cc431761221bb573639eb0fe3d.png');
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+}
+
+.secao2 {
+    min-height: 100vh;
+    padding: 130px 8% 80px;
+    background-color: rgba(255, 244, 212, 0.459);
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.titulo-secao h2,
+.texto-secao h2 {
+    font-size: 46px;
+    color: #071b4d;
+    margin-bottom: 15px;
+}
+
+.titulo-secao p {
+    font-size: 19px;
+    color: #333;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    flex: 1;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    border: 1px solid rgba(0, 76, 255, 0.35);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+    color: #004cff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* AUTISMO */
+.destaque {
+    background: rgba(255, 255, 255, 0.45);
+}
+
+.texto-secao {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+.texto-secao p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.lista {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.lista div {
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 22px;
+    border-left: 6px solid #004cff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.lista strong {
+    display: block;
+    color: #004cff;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.lista p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.secao3 {
+    min-height: 100vh;
+    padding: 130px 8% 80px;
+    background-image: url('https://img.r7.com/images/fecha-autismo-r7-estudio-30092020150914240?dimensions=1800x828&');
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+}
+::selection {
+    background-color: #ffd700; 
+    color: #000;
+}
